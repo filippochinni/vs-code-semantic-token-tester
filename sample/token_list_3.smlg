@@ -1,0 +1,33 @@
+
+
+
+
+Semantic Token Types:
+    [comment] [function] [keyword] [number] [string] [type] [variable]
+
+	[constant] [entity] [invalid] [markup] [meta] [storage] [support] [emphasis] [strong]
+
+    [regexp] [operator] [namespace] [struct] [class] [interface] [enum]
+    [typeParameter] [method] [macro] [parameter] [property] [label] [decorator]
+
+    [annotation] [annotationMember] [arrow] [bracket] [builtinConstant]
+    [clsParameter] [colon] [curlybrace] [enumMember]
+    [event] [intrinsic] [magicFunction] [modifier] [module] [parenthesis] [record]
+    [recordComponent] [selfParameter] [semicolon] [tomlArrayKey] [tomlTableKey]
+
+Token Modifiers
+	[invalid] [invalid.deprecated] [invalid.illegal]
+    [keyword] [keyword.control] [keyword.operator] [keyword.operator.arithmetic]
+    [keyword.operator.assignment] [keyword.operator.logical] [keyword.operator.new]
+    [keyword.other] [markup] [markup.bold] [markup.changed] [markup.deleted]
+    [markup.heading] [markup.inline.raw] [markup.inserted] [markup.italic] [markup.list]
+    [markup.list.numbered] [markup.list.unnumbered] [markup.other] [markup.quote]
+    [markup.raw] [markup.underline] [markup.underline.link] [meta] [meta.block]
+    [meta.cast] [meta.class] [meta.function] [meta.function-call] [meta.preprocessor]
+    [meta.return-type] [meta.selector] [meta.tag] [meta.type] [meta.type.annotation]
+
+
+
+
+An error case:
+    [notInLegend]

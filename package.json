@@ -1,0 +1,153 @@
+{
+	"name": "semantic-tokens-sample",
+	"displayName": "semantic-tokens-sample",
+	"description": "Sample showing the Semantic Tokens Provider API",
+	"version": "0.0.1",
+	"publisher": "vscode-samples",
+	"private": true,
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Microsoft/vscode-extension-samples"
+	},
+	"engines": {
+		"vscode": "^1.100.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onLanguage:semanticLanguage"
+	],
+	"main": "./out/extension.js",
+	"contributes": {
+		"languages": [
+			{
+				"id": "semanticLanguage",
+				"extensions": [
+					".semanticLanguage",
+					".smlg"
+				]
+			}
+		],
+		"semanticTokenScopes": [
+			{
+				"scopes": {
+					"comment": ["comment"],
+					"comment.block.documentation": ["comment.block.documentation"],
+					"constant": ["constant"],
+					"constant.character": ["constant.character"],
+					"constant.character.escape": ["constant.character.escape"],
+					"constant.numeric": ["constant.numeric"],
+					"constant.numeric.float": ["constant.numeric.float"],
+					"constant.numeric.hex": ["constant.numeric.hex"],
+					"constant.numeric.integer": ["constant.numeric.integer"],
+					"constant.numeric.octal": ["constant.numeric.octal"],
+					"constant.other": ["constant.other"],
+					"constant.other.regexp": ["constant.other.regexp"],
+					"constant.rgb-value": ["constant.rgb-value"],
+					"emphasis": ["emphasis"],
+					"entity": ["entity"],
+					"entity.name": ["entity.name"],
+					"entity.name.class": ["entity.name.class"],
+					"entity.name.function": ["entity.name.function"],
+					"entity.name.method": ["entity.name.method"],
+					"entity.name.section": ["entity.name.section"],
+					"entity.name.selector": ["entity.name.selector"],
+					"entity.name.tag": ["entity.name.tag"],
+					"entity.name.type": ["entity.name.type"],
+					"entity.other": ["entity.other"],
+					"entity.other.name": ["entity.other.name"],
+					"entity.other.attribute-name": ["entity.other.attribute-name"],
+					"entity.other.inherited-class": ["entity.other.inherited-class"],
+					"invalid": ["invalid"],
+					"invalid.deprecated": ["invalid.deprecated"],
+					"invalid.illegal": ["invalid.illegal"],
+					"keyword": ["keyword"],
+					"keyword.control": ["keyword.control"],
+					"keyword.operator": ["keyword.operator"],
+					"keyword.operator.arithmetic": ["keyword.operator.arithmetic"],
+					"keyword.operator.assignment": ["keyword.operator.assignment"],
+					"keyword.operator.logical": ["keyword.operator.logical"],
+					"keyword.operator.new": ["keyword.operator.new"],
+					"keyword.other": ["keyword.other"],
+					"markup": ["markup"],
+					"markup.bold": ["markup.bold"],
+					"markup.changed": ["markup.changed"],
+					"markup.deleted": ["markup.deleted"],
+					"markup.heading": ["markup.heading"],
+					"markup.inline.raw": ["markup.inline.raw"],
+					"markup.inserted": ["markup.inserted"],
+					"markup.italic": ["markup.italic"],
+					"markup.list": ["markup.list"],
+					"markup.list.numbered": ["markup.list.numbered"],
+					"markup.list.unnumbered": ["markup.list.unnumbered"],
+					"markup.other": ["markup.other"],
+					"markup.quote": ["markup.quote"],
+					"markup.raw": ["markup.raw"],
+					"markup.underline": ["markup.underline"],
+					"markup.underline.link": ["markup.underline.link"],
+					"meta": ["meta"],
+					"meta.block": ["meta.block"],
+					"meta.cast": ["meta.cast"],
+					"meta.class": ["meta.class"],
+					"meta.function": ["meta.function"],
+					"meta.function.call": ["meta.function.call"],
+					"meta.preprocessor": ["meta.preprocessor"],
+					"meta.return-type": ["meta.return-type"],
+					"meta.selector": ["meta.selector"],
+					"meta.tag": ["meta.tag"],
+					"meta.type": ["meta.type"],
+					"meta.type.annotation": ["meta.type.annotation"],
+					"punctuation": ["punctuation"],
+					"punctuation.separator": ["punctuation.separator"],
+					"punctuation.separator.continuation": ["punctuation.separator.continuation"],
+					"punctuation.terminator": ["punctuation.terminator"],
+					"storage": ["storage"],
+					"storage.modifier": ["storage.modifier"],
+					"storage.type": ["storage.type"],
+					"strong": ["strong"],
+					"string": ["string"],
+					"string.interpolated": ["string.interpolated"],
+					"string.other": ["string.other"],
+					"string.quoted": ["string.quoted"],
+					"string.quoted.double": ["string.quoted.double"],
+					"string.quoted.other": ["string.quoted.other"],
+					"string.quoted.single": ["string.quoted.single"],
+					"string.quoted.triple": ["string.quoted.triple"],
+					"string.regexp": ["string.regexp"],
+					"string.unquoted": ["string.unquoted"],
+					"support": ["support"],
+					"support.class": ["support.class"],
+					"support.constant": ["support.constant"],
+					"support.function": ["support.function"],
+					"support.other": ["support.other"],
+					"support.type": ["support.type"],
+					"support.type.property-name": ["support.type.property-name"],
+					"support.variable": ["support.variable"],
+					"variable": ["variable"],
+					"variable.language": ["variable.language"],
+					"variable.name": ["variable.name"],
+					"variable.other": ["variable.other"],
+					"variable.other.readwrite": ["variable.other.readwrite"],
+					"variable.parameter": ["variable.parameter"]
+				}
+			}
+		]
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run compile",
+		"compile": "tsc -p ./",
+		"lint": "eslint",
+		"watch": "tsc -watch -p ./"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.13.0",
+		"@stylistic/eslint-plugin": "^2.9.0",
+		"@types/node": "^22",
+		"@types/vscode": "^1.100.0",
+		"eslint": "^9.13.0",
+		"typescript": "^5.9.2",
+		"typescript-eslint": "^8.39.0"
+	}
+}

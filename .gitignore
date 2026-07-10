@@ -1,0 +1,7 @@
+out
+node_modules
+.vscode-test/
+*.vsix
+.cspell
+sample/.vscode
+backup_theme.json

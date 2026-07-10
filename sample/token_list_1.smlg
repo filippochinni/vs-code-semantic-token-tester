@@ -1,0 +1,53 @@
+
+
+
+
+Semantic Token Types:
+    [comment] [function] [keyword] [number] [string] [type] [variable]
+
+	[constant] [entity] [invalid] [markup] [meta] [storage] [support] [emphasis] [strong]
+
+    [regexp] [operator] [namespace] [struct] [class] [interface] [enum]
+    [typeParameter] [method] [macro] [parameter] [property] [label] [decorator]
+
+    [annotation] [annotationMember] [arrow] [bracket] [builtinConstant]
+    [clsParameter] [colon] [curlybrace] [enumMember]
+    [event] [intrinsic] [magicFunction] [modifier] [module] [parenthesis] [record]
+    [recordComponent] [selfParameter] [semicolon] [tomlArrayKey] [tomlTableKey]
+
+Token Modifiers
+	[*.abstract] [*.async] [*.builtin] [*.callable] [*.classMember] [*.const]
+    [*.constructor] [*.declaration] [*.decorator] [*.defaultLibrary] [*.definition]
+	[*.deprecated] [*.documentation] [*.enumMember] [*.generic] [*.importDeclaration]
+	[*.keywordArgument] [*.modification] [*.native] [*.overridden] [*.private]
+	[*.protected] [*.public] [*.readonly] [*.static] [*.typeArgument] [*.typeHint]
+	[*.typeHintComment]
+
+
+
+GROUPED:
+
+[operator] [intrinsic]
+
+[parenthesis] [bracket] [curlybrace] [colon] [semicolon] [arrow]
+
+[comment]
+
+[function] [method] [magicFunction]
+
+[keyword] [storage] [modifier] [*.keywordArgument]
+
+[string] [regexp] [number]
+
+[type] [class] [interface] [enum] [struct] [record] [module] [namespace] [typeParameter]
+
+[variable]
+[parameter] [clsParameter] [recordComponent] [selfParameter] [property] [enumMember]
+[constant] [builtinConstant] [macro]
+
+[label] [decorator] [annotation] [annotationMember]
+
+
+[support] [entity] [invalid] [markup] [meta]
+
+

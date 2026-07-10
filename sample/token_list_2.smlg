@@ -1,0 +1,32 @@
+
+
+
+
+Semantic Token Types:
+    [comment] [function] [keyword] [number] [string] [type] [variable]
+
+	[constant] [entity] [invalid] [markup] [meta] [storage] [support] [emphasis] [strong]
+
+    [regexp] [operator] [namespace] [struct] [class] [interface] [enum]
+    [typeParameter] [method] [macro] [parameter] [property] [label] [decorator]
+
+    [annotation] [annotationMember] [arrow] [bracket] [builtinConstant]
+    [clsParameter] [colon] [curlybrace] [enumMember]
+    [event] [intrinsic] [magicFunction] [modifier] [module] [parenthesis] [record]
+    [recordComponent] [selfParameter] [semicolon] [tomlArrayKey] [tomlTableKey]
+
+Token Modifiers
+    [comment] [comment.block.documentation] [constant] [constant.character]
+    [constant.character.escape] [constant.numeric] [constant.numeric.float]
+    [constant.numeric.hex] [constant.numeric.integer] [constant.numeric.octal]
+    [constant.other] [constant.regexp] [constant.rgb-value] [entity]
+    [entity.name] [entity.name.class] [entity.name.function] [entity.name.method]
+    [entity.name.section] [entity.name.selector] [entity.name.tag]
+    [entity.name.type] [entity.other] [entity.other.attribute-name]
+    [entity.other.inherited-class]
+
+
+
+
+An error case:
+    [notInLegend]

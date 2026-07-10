@@ -1,0 +1,32 @@
+
+
+
+
+Semantic Token Types:
+    [comment] [function] [keyword] [number] [string] [type] [variable]
+
+	[constant] [entity] [invalid] [markup] [meta] [storage] [support] [emphasis] [strong]
+
+    [regexp] [operator] [namespace] [struct] [class] [interface] [enum]
+    [typeParameter] [method] [macro] [parameter] [property] [label] [decorator]
+
+    [annotation] [annotationMember] [arrow] [bracket] [builtinConstant]
+    [clsParameter] [colon] [curlybrace] [enumMember]
+    [event] [intrinsic] [magicFunction] [modifier] [module] [parenthesis] [record]
+    [recordComponent] [selfParameter] [semicolon] [tomlArrayKey] [tomlTableKey]
+
+Token Modifiers
+    [punctuation.definition.string.begin] [punctuation.definition.string.end]
+    [punctuation.separator] [punctuation.separator.continuation] [punctuation.terminator]
+    [storage] [storage.modifier] [storage.type] [string] [string.interpolated]
+    [string.other] [string.quoted] [string.quoted.double] [string.quoted.other]
+    [string.quoted.single] [string.quoted.triple] [string.regexp] [string.unquoted]
+    [support] [support.class] [support.constant] [support.function]
+    [support.other] [support.type] [support.type.property-name] [support.variable]
+    [variable] [variable.language] [variable.name] [variable.other]
+    [variable.other.readwrite] [variable.parameter]
+
+
+
+An error case:
+    [notInLegend]
